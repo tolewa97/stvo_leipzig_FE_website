@@ -1,0 +1,19 @@
+{
+"posts": [
+{ "id": "p1", "type": "news", "title": "Neuer Stammtisch", "body": "…",
+"tags": ["stammtisch"], "createdAt": 1739123456789, "author": "admin" }
+],
+"events": [
+{ "id": "e1", "title": "Frühjahrstour", "start": 1739443200000,
+"location": "Leipzig", "kind": "tour", "desc": "…" }
+],
+"media": [
+{ "id": "m1", "url": "/assets/pics/ride1.jpg", "kind": "image", "tags":
+["tour"] },
+{ "id": "m2", "url": "/assets/vids/track-teaser.mp4", "kind": "video",
+"durationSec": 42, "tags": ["track"] }
+],
+"members": [
+{ "id": "u1", "name": "Tom", "role": "admin", "bike": "Yamaha", "city": "Leipzig" }
+]
+}

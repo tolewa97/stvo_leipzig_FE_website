@@ -1,5 +1,5 @@
 import { Injectable } from '@angular/core';
-import Keycloak, { KeycloakInstance } from 'keycloak-js';
+import Keycloak, { KeycloakInstance } from 'keycloak-js/lib/keycloak';
 
 @Injectable({ providedIn: 'root' })
 export class KeycloakService {

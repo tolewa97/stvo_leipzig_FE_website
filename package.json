@@ -7,7 +7,8 @@
     "build": "ng build",
     "watch": "ng build --watch --configuration development",
     "test": "ng test",
-    "serve:ssr:mc-frontend": "node dist/mc-frontend/server/server.mjs"
+    "serve:ssr:mc-frontend": "node dist/mc-frontend/server/server.mjs",
+    "api": "json-server --watch db.json --port 3000"
   },
   "private": true,
   "dependencies": {

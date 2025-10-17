@@ -4,13 +4,13 @@ import { RoleGuard } from './auth/role.guard';
 
 export const routes: Routes = [
   { path: '', loadComponent: () => import('./pages/home-feed/home-feed.page').then(m => m.HomeFeedPage), title: 'Newsfeed' },
-  { path: 'announcements', loadComponent: () => import('./pages/announcements/announcements.page').then(m => m.AnnouncementsPage) },
-  { path: 'announcements/:id', loadComponent: () => import('./pages/announcements/announcement-detail.page').then(m => m.AnnouncementDetailPage) },
+  // { path: 'announcements', loadComponent: () => import('./pages/announcements/announcements.page').then(m => m.AnnouncementsPage) },
+  // { path: 'announcements/:id', loadComponent: () => import('./pages/announcements/announcement-detail.page').then(m => m.AnnouncementDetailPage) },
   { path: 'events', loadComponent: () => import('./pages/events/events.page').then(m => m.EventsPage) },
-  { path: 'events/:id', loadComponent: () => import('./pages/events/event-detail.page').then(m => m.EventDetailPage) },
-  { path: 'members', loadComponent: () => import('./pages/members/members.page').then(m => m.MembersPage) },
+  // { path: 'events/:id', loadComponent: () => import('./pages/events/event-detail.page').then(m => m.EventDetailPage) },
+  // { path: 'members', loadComponent: () => import('./pages/members/members.page').then(m => m.MembersPage) },
   { path: 'gallery', loadComponent: () => import('./pages/gallery/gallery.page').then(m => m.GalleryPage) },
-  { path: 'about', loadComponent: () => import('./pages/about/about.page').then(m => m.AboutPage) },
+  // { path: 'about', loadComponent: () => import('./pages/about/about.page').then(m => m.AboutPage) },
   { path: 'contact', loadComponent: () => import('./pages/contact/contact.page').then(m => m.ContactPage) },
   { path: 'admin', canActivate: [AuthGuard, RoleGuard], data: { roles: ['admin', 'organizer'] }, loadComponent: () => import('./pages/admin/dashboard/admin-dashboard.page').then(m => m.AdminDashboardPage) },
   { path: 'admin/posts', canActivate: [AuthGuard, RoleGuard], data: { roles: ['admin', 'organizer'] }, loadComponent: () => import('./pages/admin/post-editor/post-editor.page').then(m => m.PostEditorPage) },

@@ -1,11 +1,12 @@
 import { Component } from '@angular/core';
 import { RouterLink, RouterOutlet } from '@angular/router';
 import { KeycloakService } from '../auth/keycloak.service';
+import { CommonModule } from '@angular/common';
 
 @Component({
   standalone: true,
   selector: 'app-shell',
-  imports: [RouterLink, RouterOutlet],
+  imports: [RouterLink, RouterOutlet, CommonModule],
   template: `
 <header class="container flex items-center justify-between py-4">
 <a routerLink="/" class="text-xl tracking-wide" style="font-family: var(--font-head);">NightRide MC</a>
