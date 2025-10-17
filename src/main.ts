@@ -5,7 +5,7 @@ import { HttpClientModule, HTTP_INTERCEPTORS } from '@angular/common/http';
 import { routes } from './app/app.routes';
 import { ShellComponent } from './app/layout/shell.component';
 import { KeycloakService } from './app/auth/keycloak.service';
-import { environment } from './environments/environment';
+import { environment } from './environments/environments';
 import { AuthTokenInterceptor } from './app/auth/auth-token.interceptor';
 
 (async () => {
