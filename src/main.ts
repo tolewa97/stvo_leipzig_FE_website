@@ -1,6 +1,22 @@
 import { bootstrapApplication } from '@angular/platform-browser';
-import { appConfig } from './app/app.config';
-import { AppComponent } from './app/app.component';
+import { provideRouter } from '@angular/router';
+import { importProvidersFrom } from '@angular/core';
+import { HttpClientModule, HTTP_INTERCEPTORS } from '@angular/common/http';
+import { routes } from './app/app.routes';
+import { ShellComponent } from './app/layout/shell.component';
+import { KeycloakService } from './app/auth/keycloak.service';
+import { environment } from './environments/environment';
+import { AuthTokenInterceptor } from './app/auth/auth-token.interceptor';
 
-bootstrapApplication(AppComponent, appConfig)
-  .catch((err) => console.error(err));
+(async () => {
+  const kc = new KeycloakService();
+  await kc.init(environment.keycloak);
+  await bootstrapApplication(ShellComponent, {
+    providers: [
+      provideRouter(routes),
+      importProvidersFrom(HttpClientModule),
+      { provide: KeycloakService, useValue: kc },
+      { provide: HTTP_INTERCEPTORS, multi: true, useClass: AuthTokenInterceptor }
+    ]
+  });
+})();
