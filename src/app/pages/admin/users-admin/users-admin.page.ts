@@ -13,10 +13,10 @@ interface Member {
 <section class="card">
 <h2 class="text-xl mb-4">Benutzer & Rollen</h2>
 <div class="flex gap-2 mb-4">
-<button class="px-3 py-2 rounded-xl border" [class.bg-white/10]="filter()==='all'" (click)="filter.set('all')">Alle</button>
-<button class="px-3 py-2 rounded-xl border" [class.bg-white/10]="filter()==='member'" (click)="filter.set('member')">Member</button>
-<button class="px-3 py-2 rounded-xl border" [class.bg-white/10]="filter()==='organizer'" (click)="filter.set('organizer')">Organizer</button>
-<button class="px-3 py-2 rounded-xl border" [class.bg-white/10]="filter()==='admin'" (click)="filter.set('admin')">Admin</button>
+<button class="px-3 py-2 rounded-xl border" [class.bg-white 10]="filter()==='all'" (click)="filter.set('all')">Alle</button>
+<button class="px-3 py-2 rounded-xl border" [class.bg-white 10]="filter()==='member'" (click)="filter.set('member')">Member</button>
+<button class="px-3 py-2 rounded-xl border" [class.bg-white 10]="filter()==='organizer'" (click)="filter.set('organizer')">Organizer</button>
+<button class="px-3 py-2 rounded-xl border" [class.bg-white 10]="filter()==='admin'" (click)="filter.set('admin')">Admin</button>
 </div>
 <div class="overflow-x-auto">
 <table class="w-full text-left">
