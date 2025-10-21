@@ -7,14 +7,11 @@ export class KeycloakService {
 
   init(config: { url: string; realm: string; clientId: string }) {
     this.kc = new Keycloak(config);
-
     const options: KeycloakInitOptions = {
       onLoad: 'check-sso',
       silentCheckSsoRedirectUri: `${window.location.origin}/assets/silent-check-sso.html`,
-      // optional, falls das Iframe-Check in SPAs Probleme macht:
-      // checkLoginIframe: false,
+      checkLoginIframe: false, // ggf. aktivieren, wenn nötig
     };
-
     return this.kc.init(options);
   }
 

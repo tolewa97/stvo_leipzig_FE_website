@@ -20,3 +20,5 @@ import { AuthTokenInterceptor } from './app/auth/auth-token.interceptor';
     ]
   });
 })();
+const prefersDark = matchMedia('(prefers-color-scheme: dark)').matches;
+document.documentElement.classList.toggle('dark', prefersDark);
